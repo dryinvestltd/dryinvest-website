@@ -1,0 +1,31 @@
+backend:
+  name: github
+  repo: dryinvestltd/dryinvest-website
+  branch: main
+media_folder: "images"
+public_folder: "images"
+collections:
+  - name: "listings"
+    label: "İlanlar / Listings"
+    files:
+      - name: "all"
+        label: "İlanlar"
+        file: "data/listings.json"
+        fields:
+          - label: "İlanlar"
+            name: "listings"
+            widget: "list"
+            fields:
+              - {label: "Başlık / Title", name: "title", widget: "string"}
+              - {label: "Fiyat / Price (örn £250,000 veya £1,200 pcm)", name: "price", widget: "string", required: false}
+              - {label: "Bölge / Area", name: "area", widget: "string", required: false}
+              - label: "Tip / Type"
+                name: "type"
+                widget: "select"
+                options: ["Detached", "Semi-detached", "Terraced", "Flat", "Commercial", "Shop with flat above", "Office", "Warehouse", "Land"]
+                required: false
+              - {label: "Oda / Bedrooms", name: "bedrooms", widget: "number", required: false}
+              - {label: "Tuvalet-Banyo / Bathrooms", name: "bathrooms", widget: "number", required: false}
+              - {label: "Fotoğraf / Photo", name: "photo", widget: "image", required: false}
+              - {label: "Açıklama / Description", name: "description", widget: "text", required: false}
+              - {label: "Yayında / Published", name: "published", widget: "boolean", default: true}
