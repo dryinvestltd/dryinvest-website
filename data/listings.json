@@ -1,1 +1,22 @@
-{"listings":[{"title":"3 Bedroom Flat — Durham DH1","price":"£78,000","area":"Durham DH1","type":"Flat","bedrooms":3,"photo":"/images/durham-dh1-flat.webp","photos":["/images/durham-dh1-flat.webp","/images/durham-kitchen.jpg","/images/durham-living.jpg","/images/durham-bathroom.jpg"],"description":"870 year lease. £750 per month rent guaranteed (£9,000 per year, approx. 11.5% yield). Cash buyers welcome. All services provided for purchase.","published":true}]}
+{
+  "listings": [
+    {
+      "title": "3 Bedroom Flat — Durham DH1",
+      "price": "£78,000",
+      "area": "Durham DH1",
+      "type": "Flat",
+      "bedrooms": 3,
+      "photo": "/images/durham-dh1-flat.webp",
+      "description": "870 year lease. £750 per month rent guaranteed — £9,000 per year guaranteed rent, approx. 11.5% yield. Cash buyers welcome. All services provided for purchase.",
+      "published": true,
+      "photos": [
+        "/images/durham-dh1-flat.webp",
+        "/images/durham-kitchen.jpg",
+        "/images/durham-living.jpg",
+        "/images/durham-bathroom.jpg"
+      ],
+      "title_tr": "3 Yatak Odalı Daire — Durham DH1",
+      "description_tr": "870 yıllık lease. Aylık £750 kira garantili — yılda £9,000 garanti kira, yaklaşık %11,5 getiri. Peşin alıcıya uygun. Alım için bütün hizmetler verilir."
+    }
+  ]
+}
