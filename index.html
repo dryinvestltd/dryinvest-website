@@ -1475,3 +1475,30 @@
     </script>
   </body>
 </html>
+<!-- Finance -->
+<section id="finance" class="section">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow" id="financeEyebrow">Finance</span>
+    <h2 class="section-title" id="financeTitle">70% LTV — Commercial &amp; Semi Commercial, No Valuations</h2>
+    <img id="financeImg" src="images/media-generation-create-a-premium-black-and-gol-0-86ea6eb8-546e-49d1-a5c5-3c7edff666ff.webp" alt="70% LTV — Commercial &amp; Semi Commercial, No Valuations" style="display:block;width:100%;max-width:760px;height:auto;margin:28px auto;border-radius:16px">
+    <p class="lead" style="margin:0 auto">Bulent Sevimli — <a href="tel:+447476942221">07476 942221</a> · <a href="https://www.dryinvest.co.uk">www.dryinvest.co.uk</a></p>
+  </div>
+</section>
+<script>
+(function () {
+  var s = document.getElementById('finance');
+  var services = document.getElementById('services');
+  if (s && services && services.parentNode) { services.parentNode.insertBefore(s, services); }
+  function applyFinanceLang() {
+    var lang = 'en';
+    try { lang = localStorage.getItem('dry-lang') || document.documentElement.lang || 'en'; } catch (e) {}
+    var tr = lang === 'tr';
+    document.getElementById('financeEyebrow').textContent = tr ? 'Finansman' : 'Finance';
+    document.getElementById('financeTitle').textContent = tr ? '%70 Kredi — Ticari & Yarı Ticari, Değerleme Yok' : '70% LTV — Commercial & Semi Commercial, No Valuations';
+    document.getElementById('financeImg').alt = tr ? '%70 Kredi — Ticari & Yarı Ticari, Değerleme Yok' : '70% LTV — Commercial & Semi Commercial, No Valuations';
+  }
+  applyFinanceLang();
+  document.addEventListener('click', function () { setTimeout(applyFinanceLang, 50); });
+  if (window.MutationObserver) { new MutationObserver(applyFinanceLang).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); }
+})();
+</script>
