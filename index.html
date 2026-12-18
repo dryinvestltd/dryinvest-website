@@ -1502,3 +1502,20 @@
   if (window.MutationObserver) { new MutationObserver(applyFinanceLang).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); }
 })();
 </script>
+<script>
+(function () {
+  var TR_IMG = 'images/media-generation-create-a-premium-black-and-gol-0-86ea6eb8-546e-49d1-a5c5-3c7edff666ff.webp';
+  var EN_IMG = 'images/media-generation-create-a-premium-black-and-gol-0-ddcb5d42-917a-4b3e-b72d-c0e0a614b46e.webp';
+  function applyFinanceImg() {
+    var img = document.getElementById('financeImg');
+    if (!img) return;
+    var lang = 'en';
+    try { lang = localStorage.getItem('dry-lang') || document.documentElement.lang || 'en'; } catch (e) {}
+    var src = lang === 'tr' ? TR_IMG : EN_IMG;
+    if (img.getAttribute('src') !== src) img.src = src;
+  }
+  applyFinanceImg();
+  document.addEventListener('click', function () { setTimeout(applyFinanceImg, 60); });
+  if (window.MutationObserver) { new MutationObserver(applyFinanceImg).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); }
+})();
+</script>
