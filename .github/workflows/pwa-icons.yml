@@ -26,7 +26,7 @@ jobs:
           from PIL import Image
 
           html = open('index.html', encoding='utf-8').read()
-          m = re.search(r'class="logo" src="data:image/[^;]+;base64,([^"]+)"', html)
+          m = re.search(r'class="fbrand"><img src="data:image/[^;]+;base64,([^"]+)"', html)
           if not m:
               raise SystemExit('logo data URI not found')
           logo = Image.open(io.BytesIO(base64.b64decode(m.group(1)))).convert('RGB')
